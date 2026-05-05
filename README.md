@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Alishba 👋
 
-<!--
-**alishbamughal1/alishbamughal1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Data Science Graduate
+💡 Interested in Machine Learning, Data Analysis & Computer Vision
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Skills
+
+* Python, Pandas, NumPy
+* Machine Learning, Deep Learning
+* Computer Vision (YOLOv8, OpenCV)
+
+---
+
+## 🚀 Projects
+
+### 🚗 Driver Drowsiness Detection System
+
+* Built using YOLOv8 & OpenCV
+* Detects driver fatigue in real-time
+
+---
+
+## 📫 Contact
+
+* Email: [malishba510@gmail.com](mailto:malishba510@gmail.com)
